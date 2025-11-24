@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AsyncAwaitFromScratch", "AsyncAwaitFromScratch\AsyncAwaitFromScratch.csproj", "{B32B6823-9B7F-44D1-B1D3-F56D85907715}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B32B6823-9B7F-44D1-B1D3-F56D85907715}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B32B6823-9B7F-44D1-B1D3-F56D85907715}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B32B6823-9B7F-44D1-B1D3-F56D85907715}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B32B6823-9B7F-44D1-B1D3-F56D85907715}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
